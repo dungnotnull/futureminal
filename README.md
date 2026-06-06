@@ -1,6 +1,4 @@
-﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/dungnotnull/futureminal/main/assets/logo.png" alt="Futureminal Logo" width="120" />
-</p>
+
 
 <h1 align="center">Futureminal</h1>
 
