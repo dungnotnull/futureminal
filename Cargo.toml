@@ -1,0 +1,60 @@
+﻿[workspace]
+members = [
+    "crates/futureminal",
+    "crates/futureminal-core",
+    "crates/futureminal-renderer",
+    "crates/futureminal-ai",
+    "crates/futureminal-blockchain",
+    "crates/futureminal-plugin",
+    "crates/futureminal-ipc",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0-dev"
+edition = "2021"
+authors = ["Futureminal Contributors <hello@futureminal.dev>"]
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/futureminal-dev/futureminal"
+rust-version = "1.80"
+
+[workspace.dependencies]
+tokio = { version = "1.38", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+thiserror = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+wgpu = "0.20"
+cosmic-text = "0.11"
+portable-pty = "0.8"
+reqwest = { version = "0.12", features = ["json", "stream", "rustls-tls"] }
+async-openai = "0.27"
+wasmtime = "24"
+wasmtime-wasi = "24"
+
+mlua = { version = "0.9", features = ["lua54", "async", "send", "serialize"] }
+alloy = "0.4"
+ring = "0.17"
+argon2 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.10", features = ["v4", "serde"] }
+dirs = "5.0"
+tempfile = "3.10"
+crossbeam = "0.8"
+futures = "0.3"
+bytemuck = { version = "1.16", features = ["derive"] }
+async-trait = "0.1"
+regex = "1.10"
+clap = { version = "4.5", features = ["derive"] }
+futures-util = "0.3"
+bytes = "1.7"
+notify = "6.1"
+indexmap = "2.2"
+bitflags = "2.6"
+parking_lot = "0.12"
+hex = "0.4"
+aes-gcm = "0.10"
+unicode-width = "0.2"
+

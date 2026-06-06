@@ -1,0 +1,15 @@
+﻿# Futureminal CODEOWNERS
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+*                         @futureminal-dev/core-team
+
+/crates/futureminal-core/      @futureminal-dev/core-team
+/crates/futureminal-renderer/  @futureminal-dev/renderer-team
+/crates/futureminal-ai/        @futureminal-dev/ai-team
+/crates/futureminal-blockchain/ @futureminal-dev/blockchain-team
+/crates/futureminal-plugin/    @futureminal-dev/plugin-team
+/crates/futureminal-ipc/       @futureminal-dev/core-team
+/ui/                           @futureminal-dev/ui-team
+/docs/                         @futureminal-dev/core-team
+/themes/                       @futureminal-dev/ui-team
+/plugins/                      @futureminal-dev/plugin-team

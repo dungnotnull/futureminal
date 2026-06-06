@@ -1,0 +1,27 @@
+﻿[package]
+name = "futureminal-blockchain"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+alloy = { workspace = true, optional = true }
+ring = { workspace = true }
+argon2 = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+hex = { workspace = true }
+aes-gcm = { workspace = true }
+
+[features]
+default = []
+blockchain = ["dep:alloy"]
+
+[dev-dependencies]
+tokio-test = "0.4"

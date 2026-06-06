@@ -1,0 +1,31 @@
+﻿[package]
+name = "futureminal-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+portable-pty = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+dirs = { workspace = true }
+indexmap = { workspace = true }
+bitflags = { workspace = true }
+parking_lot = { workspace = true }
+regex = { workspace = true }
+unicode-width = "0.2"
+
+
+[dev-dependencies]
+tokio-test = "0.4"
+tempfile = { workspace = true }
+

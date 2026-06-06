@@ -1,0 +1,29 @@
+﻿name = "light"
+author = "Futureminal"
+version = "1.0.0"
+
+[colors]
+background = "#f5f6fa"
+foreground = "#2d3436"
+cursor = "#0984e3"
+selection = "#dfe6e9"
+
+[colors.normal]
+black = "#636e72"
+red = "#d63031"
+green = "#00b894"
+yellow = "#fdcb6e"
+blue = "#0984e3"
+magenta = "#6c5ce7"
+cyan = "#00cec9"
+white = "#dfe6e9"
+
+[colors.bright]
+black = "#b2bec3"
+red = "#ff7675"
+green = "#55efc4"
+yellow = "#ffeaa7"
+blue = "#74b9ff"
+magenta = "#a29bfe"
+cyan = "#81ecec"
+white = "#ffffff"

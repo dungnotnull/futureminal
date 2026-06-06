@@ -1,0 +1,52 @@
+﻿# Config
+
+# Terminal behavior
+[terminal]
+scrollback_lines = 25000000
+default_shell = "auto"  # auto | bash | zsh | fish | powershell
+
+# UI
+[ui]
+theme = "dark"
+font_family = "JetBrainsMono Nerd Font"
+font_size = 13
+line_height = 1.2
+window_opacity = 0.95
+
+# AI
+[ai]
+enabled = true
+default_provider = "auto"
+privacy_mode = "strict"
+
+[ai.providers.anthropic]
+api_key_env = "ANTHROPIC_API_KEY"
+model = "claude-sonnet-4-5"
+enabled = true
+
+[ai.providers.local]
+backend = "ollama"
+url = "http://localhost:11434"
+model = "qwen2.5-coder:7b"
+enabled = true
+offline_fallback = true
+
+# Blockchain (off by default)
+[blockchain]
+enabled = false
+provider = "local"
+rpc_url = ""
+
+[blockchain.local]
+auto_start = true
+port = 8545
+
+# Plugins
+[plugins]
+sources = [
+  "https://plugins.futureminal.dev",
+]
+
+# Keybindings
+[keybindings]
+# Override default keybindings here
